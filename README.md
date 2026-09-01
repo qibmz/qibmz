@@ -1,43 +1,11 @@
-## 嘿！欢迎来到我的 GitHub 👋
+<div align="center">
 
-> 事已至此，先干饭吧，活是干不完的 🍚
+# ✨ 嗨，我是 qibmz
 
-### 关于我
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=00DC82&center=true&vCenter=true&width=520&lines=%E4%BA%8B%E5%B7%B2%E8%87%B3%E6%AD%A4+%E5%85%88%E5%90%83%E9%A5%AD%E5%90%A7" alt="typing" />
+<br />
 
-我是一名热爱折腾的前端开发者，专注于 **Vue / Nuxt 生态** 和 **Web3 区块链开发**。
+[![Blog](https://img.shields.io/badge/blog.qibmz.com-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)](https://blog.qibmz.com/)
 
-平时喜欢写写技术博客记录踩坑经历，偶尔也会研究一些有趣的新技术。
+</div>
 
-🎮 **FGO 玩家一枚！** 虽然抽卡总是非酋，但咕哒子从不放弃（x
-
----
-
-### 🛠️ 技术栈
-
-**框架** `Vue 3` `Nuxt 4` `UniApp`
-
-**语言** `TypeScript` `JavaScript`
-
-**样式** `Tailwind CSS` `UnoCSS` `Sass`
-
-**区块链** `Web3.js` `Wagmi` `Viem` `Reown/AppKit`
-
-**工具** `Vite` `ESLint` `Prettier`
-
----
-
-### 📝 最近在写什么
-
-- UniApp 跨平台开发踩坑记录
-- Vue 3 动画组件最佳实践
-- 各种开发环境配置小技巧
-
----
-
-### 🔗 找到我
-
-[![Blog](https://img.shields.io/badge/Blog-qibmz--blog.vercel.app-00DC82?style=flat-square&logo=nuxt&logoColor=white)](https://qibmz-blog.vercel.app/)
-
----
-
-<sub>✨ 每天都在学习新东西，代码写不完，但饭一定要吃！</sub>
